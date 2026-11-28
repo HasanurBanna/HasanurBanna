@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Hasanur a full-stack Web Developer 👨‍💻 working since 2024 🚀<br><br>🌱 I’m currently learning MongoDB.<br>💬 Ask me about Full Stack and related technologies.<br>
+I'm Hasanur a full-stack Web Developer 👨‍💻 working since 2024 🚀<br><br>🌱 I’m currently learning Prisma.<br>💬 Ask me about Full Stack and related technologies.<br>
 
 
 ## 🌐 Socials:
